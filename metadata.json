@@ -1,0 +1,8 @@
+{
+  "name": "MIX PROTEIN ",
+  "description": "Weekly meal-prep and recipe planner with dynamic serving scaling, drag-and-drop 7-day calendar, and an auto-compiled categorized grocery checklist.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
